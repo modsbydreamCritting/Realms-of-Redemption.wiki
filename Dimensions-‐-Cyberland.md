@@ -2,6 +2,10 @@ Craft a blue prism and use it on a frame of lapiz lazuli blocks to get to this d
 
 <img width="370" height="190" alt="2026-08-04_14 04 10" src="https://github.com/user-attachments/assets/82fc107a-af24-4c7a-a2fc-aae051f3cecc" />
 
-the recipe for a blue prism
+The recipe for a blue prism
+
+<img width="721" height="901" alt="2026-08-19_12 14 53" src="https://github.com/user-attachments/assets/ec18a30b-2ce6-4a45-a05b-c3f638fbce0e" />
+
+An activated portal to cyberland
 
 [WIP]
