@@ -22,4 +22,11 @@ Health: 100
 
 Can drop: moon coin (33%)
 
+## Flowerbed
+## Neon city
+## Prismacon
+
+### Blue crystal construct
+Can drop: 0-2 Blue crystal block (90%), Crystal key (10%), Sapphire heart (6.5%), Enchanted prism (3.2%)
+
 [WIP]
