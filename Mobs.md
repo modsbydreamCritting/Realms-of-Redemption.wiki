@@ -25,9 +25,17 @@ Can drop: moon coin (33%)
 ## Flowerbed
 ## Neon City
 ## Prismacon
+These three come in five colours: blue, green, light blue, red and yellow.
+### Crystal Construct
+Can drop: 0-2 Blue crystal block (90%), Crystal key (10%), Sapphire heart (6.5%), Enchanted Prism (3.2%)
 
-### Blue crystal construct
-Can drop: 0-2 Blue crystal block (90%), Crystal key (10%), Sapphire heart (6.5%), Enchanted prism (3.2%)
+### Crystal Golem
+Can drop: Crystal block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
+
+### Crystal Star
+Can drop: Crystal block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
+
+
 ## The Factory
 
 [WIP]
