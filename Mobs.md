@@ -27,13 +27,13 @@ Can drop: moon coin (33%)
 ## Prismacon
 These three come in five colours: blue, green, light blue, red and yellow.
 ### Crystal Construct
-Can drop: 0-2 Blue crystal block (90%), Crystal key (10%), Sapphire heart (6.5%), Enchanted Prism (3.2%)
+Can drop: 0-2 Crystal Block (90%), Crystal key (10%), Sapphire Heart (6.5%), Enchanted Prism (3.2%)
 
 ### Crystal Golem
-Can drop: Crystal block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
+Can drop: Crystal Block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
 
 ### Crystal Star
-Can drop: Crystal block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
+Can drop: Crystal Block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
 
 
 ## The Factory
