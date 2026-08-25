@@ -10,6 +10,8 @@ Can drop: googloid eye (30% chance)
 
 Health: 80
 
+Damage: 8
+
 Can drop: levitation spell (3%), gravity wand (3%)
 
 ### Guardbot
@@ -19,6 +21,8 @@ Can drop: blue metal plate (50%), battery (16%), redstone dust (16%), laser diod
 <img width="200" height="150" alt="2026-08-19_12 20 14" src="https://github.com/user-attachments/assets/486f6f90-0ae3-43c3-8704-8bd5ac0923cb" />
 
 Health: 100
+
+Damage: 9
 
 Can drop: moon coin (33%)
 
