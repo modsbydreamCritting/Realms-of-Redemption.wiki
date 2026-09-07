@@ -10,4 +10,16 @@ An activated portal to cyberland
 
 If your portal appears in a [moon dungeon](https://github.com/modsbydreamCritting/Realms-of-Redemption/wiki/Structures-%E2%80%90-Moon-Dungeon), you will have to move it as you can't get out of the dungeon without opening it from the outside with a googloid eye; and the walls and floor are unbreakable.
 
+## Structures
+### Server Tower
+Has a server room at the top.
+### Radar tower
+This is a hollow tower. It has monitor blocks at the bottom.
+### Gem cutting tower
+This has a gem cutting station at the top. Has crates, which give loot. e.g. gold, bread.
+
+
+
+
+
 [WIP]
