@@ -1,5 +1,13 @@
 ## Cyberland
 
+### Cowbot
+Health: 15
+
+### Small Robot
+Health: 30
+
+Damage: 6
+
 ### Googloid
 Health: 70
 
@@ -40,6 +48,10 @@ Found in Crystalcopter towers.
 ***
 These three come in five colours: blue, green, light blue, red and yellow.
 ### Crystal Construct
+Health: 75
+
+Damage: 8
+
 Can drop: 0-2 Crystal Block (90%), Crystal key (10%), Sapphire Heart (6.5%), Enchanted Prism (3.2%)
 
 ### Crystal Golem
@@ -50,6 +62,10 @@ Damage: 7
 Can drop: Crystal Block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
 
 ### Crystal Star
+Health: 50
+
+Damage: 7
+
 Can drop: Crystal Block (93%), Sapphire Heart (3.3%), Enchanted Prism (3.3%)
 
 
