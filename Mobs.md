@@ -3,6 +3,8 @@
 ### Cowbot
 Health: 15
 
+<img width="200" height="200" alt="2026-09-10_16 01 11 (2)" src="https://github.com/user-attachments/assets/b7f609bb-d6cf-4cbe-8a3a-319a60747a8f" />
+
 ### Small Robot
 Health: 30
 
